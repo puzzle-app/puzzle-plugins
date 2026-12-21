@@ -16,7 +16,7 @@ It is a reminder, not a gate. The agent can always finish.
 
 ## Install
 
-You need a Puzzle connection in Claude Code, on a workspace that has Runs. If you have neither yet, install `puzzle@puzzle-skills` first.
+You need a Puzzle connection in Claude Code, on a workspace that has Runs. If you have neither yet, this plugin brings `puzzle-skills`, which includes the Puzzle connector; sign in through `/mcp`.
 
 ```bash
 claude plugin marketplace add puzzle-app/puzzle-skills
