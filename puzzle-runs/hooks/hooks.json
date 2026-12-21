@@ -1,5 +1,5 @@
 {
-  "description": "Puzzle run logging: tells the agent at session start to record mapped work as runs, tracks which runs it opened, and reminds it once to close them before it finishes.",
+  "description": "Puzzle run logging: tells the agent at session start to record mapped work as runs, tracks which runs it opened and whether it did work, and reminds it once before it finishes to close open runs or account for work it never logged.",
   "hooks": {
     "SessionStart": [
       {
@@ -14,7 +14,7 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "mcp__.*__log_run_event",
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|mcp__.*",
         "hooks": [
           {
             "type": "command",
